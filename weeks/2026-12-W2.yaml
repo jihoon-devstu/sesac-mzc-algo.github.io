@@ -1,0 +1,124 @@
+topic: graph
+topic-name: 그래프
+start: 2026-12-07
+end: 2026-12-13
+suggestions:
+  - id: leetcode-997
+    source: leetcode
+    title: 997. Find the Town Judge
+    url: https://leetcode.com/problems/find-the-town-judge/
+    difficulty: 1
+    label: Easy
+  - id: programmers-49191
+    source: programmers
+    title: 순위
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/49191
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-785
+    source: leetcode
+    title: 785. Is Graph Bipartite?
+    url: https://leetcode.com/problems/is-graph-bipartite/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-839
+    source: leetcode
+    title: 839. Similar String Groups
+    url: https://leetcode.com/problems/similar-string-groups/
+    difficulty: 3
+    label: Hard
+  - id: programmers-49189
+    source: programmers
+    title: 가장 먼 노드
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/49189
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-207
+    source: leetcode
+    title: 207. Course Schedule
+    url: https://leetcode.com/problems/course-schedule/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-1192
+    source: leetcode
+    title: 1192. Critical Connections in a Network
+    url: https://leetcode.com/problems/critical-connections-in-a-network/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-128
+    source: leetcode
+    title: 128. Longest Consecutive Sequence
+    url: https://leetcode.com/problems/longest-consecutive-sequence/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-803
+    source: leetcode
+    title: 803. Bricks Falling When Hit
+    url: https://leetcode.com/problems/bricks-falling-when-hit/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-1129
+    source: leetcode
+    title: 1129. Shortest Path with Alternating Colors
+    url: https://leetcode.com/problems/shortest-path-with-alternating-colors/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-952
+    source: leetcode
+    title: 952. Largest Component Size by Common Factor
+    url: https://leetcode.com/problems/largest-component-size-by-common-factor/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-547
+    source: leetcode
+    title: 547. Number of Provinces
+    url: https://leetcode.com/problems/number-of-provinces/
+    difficulty: 2
+    label: Medium
+problems:
+  - id: leetcode-1
+    source: leetcode
+    title: 1. Two Sum
+    url: https://leetcode.com/problems/two-sum/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-122
+    source: leetcode
+    title: 122. Best Time to Buy and Sell Stock II
+    url: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-138
+    source: leetcode
+    title: 138. Copy List with Random Pointer
+    url: https://leetcode.com/problems/copy-list-with-random-pointer/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-48
+    source: leetcode
+    title: 48. Rotate Image
+    url: https://leetcode.com/problems/rotate-image/
+    difficulty: 2
+    label: Medium
+  - id: programmers-42579
+    source: programmers
+    title: 베스트앨범
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42579
+    difficulty: 2
+    label: Lv.3
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-1
+  myh7754:
+    picked: []
+    random: leetcode-138
+  perish95:
+    picked: []
+    random: leetcode-48
+  pinodo:
+    picked: []
+    random: leetcode-122
+  sjungwon03:
+    picked: []
+    random: programmers-42579
