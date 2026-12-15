@@ -1,0 +1,124 @@
+topic: shortest-path
+topic-name: 최단 경로
+start: 2026-12-14
+end: 2026-12-20
+suggestions:
+  - id: leetcode-997
+    source: leetcode
+    title: 997. Find the Town Judge
+    url: https://leetcode.com/problems/find-the-town-judge/
+    difficulty: 1
+    label: Easy
+  - id: programmers-12978
+    source: programmers
+    title: 배달
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12978
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-547
+    source: leetcode
+    title: 547. Number of Provinces
+    url: https://leetcode.com/problems/number-of-provinces/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-1192
+    source: leetcode
+    title: 1192. Critical Connections in a Network
+    url: https://leetcode.com/problems/critical-connections-in-a-network/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-841
+    source: leetcode
+    title: 841. Keys and Rooms
+    url: https://leetcode.com/problems/keys-and-rooms/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-847
+    source: leetcode
+    title: 847. Shortest Path Visiting All Nodes
+    url: https://leetcode.com/problems/shortest-path-visiting-all-nodes/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-207
+    source: leetcode
+    title: 207. Course Schedule
+    url: https://leetcode.com/problems/course-schedule/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-928
+    source: leetcode
+    title: 928. Minimize Malware Spread II
+    url: https://leetcode.com/problems/minimize-malware-spread-ii/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-133
+    source: leetcode
+    title: 133. Clone Graph
+    url: https://leetcode.com/problems/clone-graph/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-882
+    source: leetcode
+    title: 882. Reachable Nodes In Subdivided Graph
+    url: https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-399
+    source: leetcode
+    title: 399. Evaluate Division
+    url: https://leetcode.com/problems/evaluate-division/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-332
+    source: leetcode
+    title: 332. Reconstruct Itinerary
+    url: https://leetcode.com/problems/reconstruct-itinerary/
+    difficulty: 3
+    label: Hard
+problems:
+  - id: leetcode-28
+    source: leetcode
+    title: 28. Find the Index of the First Occurrence in a String
+    url: https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-69
+    source: leetcode
+    title: 69. Sqrt(x)
+    url: https://leetcode.com/problems/sqrtx/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-744
+    source: leetcode
+    title: 744. Find Smallest Letter Greater Than Target
+    url: https://leetcode.com/problems/find-smallest-letter-greater-than-target/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-983
+    source: leetcode
+    title: 983. Minimum Cost For Tickets
+    url: https://leetcode.com/problems/minimum-cost-for-tickets/
+    difficulty: 2
+    label: Medium
+  - id: programmers-60058
+    source: programmers
+    title: 괄호 변환
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/60058
+    difficulty: 2
+    label: Lv.2
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-69
+  myh7754:
+    picked: []
+    random: leetcode-744
+  perish95:
+    picked: []
+    random: leetcode-983
+  pinodo:
+    picked: []
+    random: leetcode-28
+  sjungwon03:
+    picked: []
+    random: programmers-60058
