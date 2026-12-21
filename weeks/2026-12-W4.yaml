@@ -1,0 +1,124 @@
+topic: string
+topic-name: 문자열
+start: 2026-12-21
+end: 2026-12-27
+suggestions:
+  - id: programmers-12918
+    source: programmers
+    title: 문자열 다루기 기본
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12918
+    difficulty: 1
+    label: Lv.1
+  - id: leetcode-242
+    source: leetcode
+    title: 242. Valid Anagram
+    url: https://leetcode.com/problems/valid-anagram/
+    difficulty: 1
+    label: Easy
+  - id: programmers-60058
+    source: programmers
+    title: 괄호 변환
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/60058
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-3
+    source: leetcode
+    title: 3. Longest Substring Without Repeating Characters
+    url: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-224
+    source: leetcode
+    title: 224. Basic Calculator
+    url: https://leetcode.com/problems/basic-calculator/
+    difficulty: 3
+    label: Hard
+  - id: programmers-72410
+    source: programmers
+    title: 신규 아이디 추천
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/72410
+    difficulty: 1
+    label: Lv.1
+  - id: leetcode-383
+    source: leetcode
+    title: 383. Ransom Note
+    url: https://leetcode.com/problems/ransom-note/
+    difficulty: 1
+    label: Easy
+  - id: programmers-12951
+    source: programmers
+    title: JadenCase 문자열 만들기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12951
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-649
+    source: leetcode
+    title: 649. Dota2 Senate
+    url: https://leetcode.com/problems/dota2-senate/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-76
+    source: leetcode
+    title: 76. Minimum Window Substring
+    url: https://leetcode.com/problems/minimum-window-substring/
+    difficulty: 3
+    label: Hard
+  - id: programmers-12925
+    source: programmers
+    title: 문자열을 정수로 바꾸기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12925
+    difficulty: 1
+    label: Lv.1
+  - id: leetcode-14
+    source: leetcode
+    title: 14. Longest Common Prefix
+    url: https://leetcode.com/problems/longest-common-prefix/
+    difficulty: 1
+    label: Easy
+problems:
+  - id: leetcode-1129
+    source: leetcode
+    title: 1129. Shortest Path with Alternating Colors
+    url: https://leetcode.com/problems/shortest-path-with-alternating-colors/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-12
+    source: leetcode
+    title: 12. Integer to Roman
+    url: https://leetcode.com/problems/integer-to-roman/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-242
+    source: leetcode
+    title: 242. Valid Anagram
+    url: https://leetcode.com/problems/valid-anagram/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-997
+    source: leetcode
+    title: 997. Find the Town Judge
+    url: https://leetcode.com/problems/find-the-town-judge/
+    difficulty: 1
+    label: Easy
+  - id: programmers-12909
+    source: programmers
+    title: 올바른 괄호
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12909
+    difficulty: 2
+    label: Lv.2
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-242
+  myh7754:
+    picked: []
+    random: programmers-12909
+  perish95:
+    picked: []
+    random: leetcode-12
+  pinodo:
+    picked: []
+    random: leetcode-1129
+  sjungwon03:
+    picked: []
+    random: leetcode-997
