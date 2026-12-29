@@ -1,0 +1,124 @@
+topic: simulation
+topic-name: 구현 / 시뮬레이션
+start: 2026-12-28
+end: 2027-01-03
+suggestions:
+  - id: programmers-92334
+    source: programmers
+    title: 신고 결과 받기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/92334
+    difficulty: 1
+    label: Lv.1
+  - id: leetcode-67
+    source: leetcode
+    title: 67. Add Binary
+    url: https://leetcode.com/problems/add-binary/
+    difficulty: 1
+    label: Easy
+  - id: programmers-12981
+    source: programmers
+    title: 영어 끝말잇기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12981
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-200
+    source: leetcode
+    title: 200. Number of Islands
+    url: https://leetcode.com/problems/number-of-islands/
+    difficulty: 2
+    label: Medium
+  - id: programmers-42891
+    source: programmers
+    title: 무지의 먹방 라이브
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42891
+    difficulty: 3
+    label: Lv.4
+  - id: leetcode-68
+    source: leetcode
+    title: 68. Text Justification
+    url: https://leetcode.com/problems/text-justification/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-463
+    source: leetcode
+    title: 463. Island Perimeter
+    url: https://leetcode.com/problems/island-perimeter/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42888
+    source: programmers
+    title: 오픈채팅방
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42888
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-417
+    source: leetcode
+    title: 417. Pacific Atlantic Water Flow
+    url: https://leetcode.com/problems/pacific-atlantic-water-flow/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-864
+    source: leetcode
+    title: 864. Shortest Path to Get All Keys
+    url: https://leetcode.com/problems/shortest-path-to-get-all-keys/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-892
+    source: leetcode
+    title: 892. Surface Area of 3D Shapes
+    url: https://leetcode.com/problems/surface-area-of-3d-shapes/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42890
+    source: programmers
+    title: 후보키
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42890
+    difficulty: 2
+    label: Lv.3
+problems:
+  - id: leetcode-199
+    source: leetcode
+    title: 199. Binary Tree Right Side View
+    url: https://leetcode.com/problems/binary-tree-right-side-view/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-77
+    source: leetcode
+    title: 77. Combinations
+    url: https://leetcode.com/problems/combinations/
+    difficulty: 2
+    label: Medium
+  - id: programmers-12922
+    source: programmers
+    title: 수박수박수박수박수박수?
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12922
+    difficulty: 1
+    label: Lv.1
+  - id: programmers-42627
+    source: programmers
+    title: 디스크 컨트롤러
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42627
+    difficulty: 2
+    label: Lv.3
+  - id: programmers-43105
+    source: programmers
+    title: 정수 삼각형
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/43105
+    difficulty: 2
+    label: Lv.3
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: programmers-12922
+  myh7754:
+    picked: []
+    random: leetcode-199
+  perish95:
+    picked: []
+    random: programmers-42627
+  pinodo:
+    picked: []
+    random: leetcode-77
+  sjungwon03:
+    picked: []
+    random: programmers-43105
