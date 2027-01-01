@@ -7509,8 +7509,8 @@
     "source": "leetcode",
     "title": "67. Add Binary",
     "url": "https://leetcode.com/problems/add-binary/",
-    "difficulty": 1,
-    "label": "Easy",
+    "difficulty": 2,
+    "label": "Medium",
     "topics": [
       "math",
       "string",
